@@ -7,24 +7,132 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		065CFD2971004596B26ACA94 /* Roboto_SemiCondensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3A1CC54D7E164FB1A91B859C /* Roboto_SemiCondensed-MediumItalic.ttf */; };
+		091D6ED6110E41F6A4B8E8C2 /* Roboto-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0F24A11FB22B44D4B3DE6E04 /* Roboto-Medium.ttf */; };
 		0C80B921A6F3F58F76C31292 /* libPods-FacebookSymbian.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-FacebookSymbian.a */; };
+		0EF52E890DD24D1FA67506BB /* Roboto_SemiCondensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4B8651C7DDAB48CD98D2638F /* Roboto_SemiCondensed-Italic.ttf */; };
 		10C5C9B559ACBF18691BBF66 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		11B5FB86D71D4D15BAB32A16 /* Roboto_SemiCondensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CCD0000A166F415697757982 /* Roboto_SemiCondensed-LightItalic.ttf */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		16168D3DAA7C482B8C2AAE70 /* Roboto_SemiCondensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C67AB07A9D7B4B8092433ABC /* Roboto_SemiCondensed-ExtraLight.ttf */; };
+		1BBDE2C03F5A4B6FA5A4BB2C /* Roboto-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E91FBCB0F7A44D2BB4FA7164 /* Roboto-MediumItalic.ttf */; };
+		222AEED61AF740498922A865 /* Roboto_SemiCondensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D32BE40991034C1891F89D30 /* Roboto_SemiCondensed-Black.ttf */; };
+		27D32858976D4895A8682C80 /* Roboto-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1885132381FC4BEEB441EF95 /* Roboto-Light.ttf */; };
+		389CE34FB6E3426386320C22 /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 37FDF67CBC1F41C1811B6B69 /* Roboto_Condensed-ExtraLightItalic.ttf */; };
+		3B293544DC9546408A4E5A9B /* Roboto_Condensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E9AA3B78FA3A4337BB7E8860 /* Roboto_Condensed-Bold.ttf */; };
+		3C2C404B71134AE7B8CFC304 /* Roboto_Condensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 43DDB3A847754C21B021551D /* Roboto_Condensed-Regular.ttf */; };
+		3F6ABCFA07CA4CE5A58763C7 /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1034B97A31A34398A8FDE341 /* Roboto_SemiCondensed-ExtraBoldItalic.ttf */; };
+		4018F00E390B465AAE4E7387 /* Roboto_SemiCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EF43F8103B8845A29EEC211A /* Roboto_SemiCondensed-ExtraBold.ttf */; };
+		41DA34DF39F7457289132759 /* Roboto_Condensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1138F13CF1F54DBCAF814113 /* Roboto_Condensed-Medium.ttf */; };
+		42C8A0AF573E49F6A5EC50F2 /* Roboto_Condensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8F077ADE03E47F8B045C8C5 /* Roboto_Condensed-ExtraBoldItalic.ttf */; };
+		47051BDDEABD49DEA463C64C /* Roboto_Condensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 39F02194242242F6AFAF97E5 /* Roboto_Condensed-SemiBold.ttf */; };
+		48CAF4A25D574EB481B20CCD /* Roboto-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 31C53744F0C64BD991A12966 /* Roboto-BlackItalic.ttf */; };
+		49035BF9EBFE4FA1812ABB54 /* Roboto_Condensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A847F689DBB64DA38B019A81 /* Roboto_Condensed-BlackItalic.ttf */; };
+		4B424A7528E641C29A713D4C /* Roboto-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FD0F464C7B4A4E4AB979916B /* Roboto-ThinItalic.ttf */; };
+		4E3CE4BB7CA54D7681F337AC /* Roboto_SemiCondensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9D5299EA9F5A46A296E106AD /* Roboto_SemiCondensed-ExtraLightItalic.ttf */; };
+		50CB5F207532496EB7719432 /* Roboto_Condensed-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FCEDCF7F757B4FD090453CEA /* Roboto_Condensed-ThinItalic.ttf */; };
+		57F7C432F1F743BB9D0100A2 /* Roboto_Condensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2EB7F4E61AA64D35A1CC763B /* Roboto_Condensed-LightItalic.ttf */; };
+		645C4A38F7C340949C6CD14A /* Roboto_SemiCondensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2196D928488643EB898DE0E5 /* Roboto_SemiCondensed-Medium.ttf */; };
+		689C86FDA8C34BAFB520F8E6 /* Roboto_Condensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E625426DAF934B11A19E2731 /* Roboto_Condensed-Black.ttf */; };
+		721BB89B3B64420AAB8FCA6F /* Roboto_Condensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 29C3EAF7490B4128941AADFD /* Roboto_Condensed-ExtraBold.ttf */; };
+		7447BD816452437581E28C6B /* Roboto-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E79BFCBC4FF641AB9DCE95C1 /* Roboto-SemiBoldItalic.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		76660C73117045CABD9BF2A4 /* Roboto_SemiCondensed-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8E9D6388EAC460685E25829 /* Roboto_SemiCondensed-Thin.ttf */; };
+		7F1403DF849F4947822E7EFB /* Roboto_Condensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 556E0FCA244242F68CE5CA82 /* Roboto_Condensed-ExtraLight.ttf */; };
+		8046FA63EACE40B3991923CC /* Roboto_SemiCondensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A1746B8CA2DD40449B86354D /* Roboto_SemiCondensed-Light.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8A9E1B4714AE44F9AE299201 /* Roboto_SemiCondensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5884E319C55C4FC9AB3B9262 /* Roboto_SemiCondensed-SemiBoldItalic.ttf */; };
+		8ABC364541624A9EBE569309 /* Roboto_SemiCondensed-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1DA9F46670DE494694CEB1F4 /* Roboto_SemiCondensed-ThinItalic.ttf */; };
+		8E5BD8C0F45B49808D6321B2 /* Roboto_Condensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9187317E9CD04137B4D31EF5 /* Roboto_Condensed-BoldItalic.ttf */; };
+		913523EB0B9948B2A2C2A823 /* Roboto_Condensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3FDBA0C185DB41AE84097AFD /* Roboto_Condensed-SemiBoldItalic.ttf */; };
+		9294AA02EB24487BA02C2195 /* Roboto_SemiCondensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C4184C15A46D473DBEEE9FDB /* Roboto_SemiCondensed-BoldItalic.ttf */; };
+		9A8F4CBBCFE847A9B8168A6D /* Roboto_SemiCondensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4B643FB3F72A45FCB43CFA0B /* Roboto_SemiCondensed-BlackItalic.ttf */; };
+		9D40F5017CCC4349B8851685 /* Roboto-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C3D1EC9AC2DA435EA9DE2E61 /* Roboto-ExtraLight.ttf */; };
+		9E95F6B6D84A452699A3CB80 /* Roboto_SemiCondensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7B09480E85044781B501CB96 /* Roboto_SemiCondensed-SemiBold.ttf */; };
+		A22FC9489E134266AC288B18 /* Roboto_SemiCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E3C6900765334272BB85798F /* Roboto_SemiCondensed-Regular.ttf */; };
+		A7F09D13F33D4CEF92A1548A /* Roboto-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D1E9876D9896476E8A638840 /* Roboto-Bold.ttf */; };
+		A987E59C8BC6487689C2A00F /* Roboto_Condensed-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 90F36D347C4043769BEB4969 /* Roboto_Condensed-Thin.ttf */; };
+		ABA5746D4B7D4E34B71559FD /* Roboto-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2458B5147F3747F6BFAB8EF5 /* Roboto-SemiBold.ttf */; };
+		B89C54F676334D37AE6B387F /* Roboto_Condensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5A8829FE8AEC408A87484899 /* Roboto_Condensed-Light.ttf */; };
+		C03445EEC8AA41B0934CDC53 /* Roboto-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9A8A5FD24DD34E77974EDCDC /* Roboto-Regular.ttf */; };
+		D21F6F51F4494733B97C380C /* Roboto-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 75866D50758D4E02A204A165 /* Roboto-Thin.ttf */; };
+		D55A5FEE71344096AFB13799 /* Roboto-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6316BCEE80894FB6B9707A27 /* Roboto-ExtraBold.ttf */; };
+		D59514382CCF49508BD4F9C3 /* Roboto_Condensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4930D309125D4E2D8132321D /* Roboto_Condensed-Italic.ttf */; };
+		D9FF2E370A224DF0B43CC242 /* Roboto-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F76606E6CDEF4EA4B4966B4F /* Roboto-Black.ttf */; };
+		E08025E318FE480CA2699D2A /* Roboto-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1A8EEA2A31504D05AB63CCB0 /* Roboto-LightItalic.ttf */; };
+		E931636545164AAA86EEF420 /* Roboto_Condensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6E1B3836196D464EB1579E48 /* Roboto_Condensed-MediumItalic.ttf */; };
+		E9540200922B440D8E875D26 /* Roboto-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B602FE69A1864CCF92892E85 /* Roboto-Italic.ttf */; };
+		EB02D433BDEA45609B64755C /* Roboto-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FFDE0458FAFE455484856FEE /* Roboto-ExtraBoldItalic.ttf */; };
+		F4ABB131B4BC48E6A9F694AF /* Roboto-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 061C082DB6E144C99A1426A1 /* Roboto-ExtraLightItalic.ttf */; };
+		F6AD478A047F48AFAD731E19 /* Roboto-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FC57B0FFD9744598891927F5 /* Roboto-BoldItalic.ttf */; };
+		FF2D017C9B924AB481D982D8 /* Roboto_SemiCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2CD65078C4C943E4B7A44C75 /* Roboto_SemiCondensed-Bold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		061C082DB6E144C99A1426A1 /* Roboto-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-ExtraLightItalic.ttf"; path = "../assets/fonts/Roboto-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		0F24A11FB22B44D4B3DE6E04 /* Roboto-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Medium.ttf"; path = "../assets/fonts/Roboto-Medium.ttf"; sourceTree = "<group>"; };
+		1034B97A31A34398A8FDE341 /* Roboto_SemiCondensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-ExtraBoldItalic.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		1138F13CF1F54DBCAF814113 /* Roboto_Condensed-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-Medium.ttf"; path = "../assets/fonts/Roboto_Condensed-Medium.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* FacebookSymbian.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FacebookSymbian.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = FacebookSymbian/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = FacebookSymbian/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = FacebookSymbian/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		1885132381FC4BEEB441EF95 /* Roboto-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Light.ttf"; path = "../assets/fonts/Roboto-Light.ttf"; sourceTree = "<group>"; };
+		1A8EEA2A31504D05AB63CCB0 /* Roboto-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-LightItalic.ttf"; path = "../assets/fonts/Roboto-LightItalic.ttf"; sourceTree = "<group>"; };
+		1DA9F46670DE494694CEB1F4 /* Roboto_SemiCondensed-ThinItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-ThinItalic.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-ThinItalic.ttf"; sourceTree = "<group>"; };
+		2196D928488643EB898DE0E5 /* Roboto_SemiCondensed-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-Medium.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-Medium.ttf"; sourceTree = "<group>"; };
+		2458B5147F3747F6BFAB8EF5 /* Roboto-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-SemiBold.ttf"; path = "../assets/fonts/Roboto-SemiBold.ttf"; sourceTree = "<group>"; };
+		29C3EAF7490B4128941AADFD /* Roboto_Condensed-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-ExtraBold.ttf"; path = "../assets/fonts/Roboto_Condensed-ExtraBold.ttf"; sourceTree = "<group>"; };
+		2CD65078C4C943E4B7A44C75 /* Roboto_SemiCondensed-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-Bold.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-Bold.ttf"; sourceTree = "<group>"; };
+		2EB7F4E61AA64D35A1CC763B /* Roboto_Condensed-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-LightItalic.ttf"; path = "../assets/fonts/Roboto_Condensed-LightItalic.ttf"; sourceTree = "<group>"; };
+		31C53744F0C64BD991A12966 /* Roboto-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-BlackItalic.ttf"; path = "../assets/fonts/Roboto-BlackItalic.ttf"; sourceTree = "<group>"; };
+		37FDF67CBC1F41C1811B6B69 /* Roboto_Condensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-ExtraLightItalic.ttf"; path = "../assets/fonts/Roboto_Condensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		39F02194242242F6AFAF97E5 /* Roboto_Condensed-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-SemiBold.ttf"; path = "../assets/fonts/Roboto_Condensed-SemiBold.ttf"; sourceTree = "<group>"; };
+		3A1CC54D7E164FB1A91B859C /* Roboto_SemiCondensed-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-MediumItalic.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-MediumItalic.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-FacebookSymbian.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FacebookSymbian.debug.xcconfig"; path = "Target Support Files/Pods-FacebookSymbian/Pods-FacebookSymbian.debug.xcconfig"; sourceTree = "<group>"; };
+		3FDBA0C185DB41AE84097AFD /* Roboto_Condensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-SemiBoldItalic.ttf"; path = "../assets/fonts/Roboto_Condensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		43DDB3A847754C21B021551D /* Roboto_Condensed-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-Regular.ttf"; path = "../assets/fonts/Roboto_Condensed-Regular.ttf"; sourceTree = "<group>"; };
+		4930D309125D4E2D8132321D /* Roboto_Condensed-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-Italic.ttf"; path = "../assets/fonts/Roboto_Condensed-Italic.ttf"; sourceTree = "<group>"; };
+		4B643FB3F72A45FCB43CFA0B /* Roboto_SemiCondensed-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-BlackItalic.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-BlackItalic.ttf"; sourceTree = "<group>"; };
+		4B8651C7DDAB48CD98D2638F /* Roboto_SemiCondensed-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-Italic.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-Italic.ttf"; sourceTree = "<group>"; };
+		556E0FCA244242F68CE5CA82 /* Roboto_Condensed-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-ExtraLight.ttf"; path = "../assets/fonts/Roboto_Condensed-ExtraLight.ttf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-FacebookSymbian.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FacebookSymbian.release.xcconfig"; path = "Target Support Files/Pods-FacebookSymbian/Pods-FacebookSymbian.release.xcconfig"; sourceTree = "<group>"; };
+		5884E319C55C4FC9AB3B9262 /* Roboto_SemiCondensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-SemiBoldItalic.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		5A8829FE8AEC408A87484899 /* Roboto_Condensed-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-Light.ttf"; path = "../assets/fonts/Roboto_Condensed-Light.ttf"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-FacebookSymbian.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-FacebookSymbian.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6316BCEE80894FB6B9707A27 /* Roboto-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-ExtraBold.ttf"; path = "../assets/fonts/Roboto-ExtraBold.ttf"; sourceTree = "<group>"; };
+		6E1B3836196D464EB1579E48 /* Roboto_Condensed-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-MediumItalic.ttf"; path = "../assets/fonts/Roboto_Condensed-MediumItalic.ttf"; sourceTree = "<group>"; };
+		75866D50758D4E02A204A165 /* Roboto-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Thin.ttf"; path = "../assets/fonts/Roboto-Thin.ttf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = FacebookSymbian/AppDelegate.swift; sourceTree = "<group>"; };
+		7B09480E85044781B501CB96 /* Roboto_SemiCondensed-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-SemiBold.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-SemiBold.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = FacebookSymbian/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		90F36D347C4043769BEB4969 /* Roboto_Condensed-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-Thin.ttf"; path = "../assets/fonts/Roboto_Condensed-Thin.ttf"; sourceTree = "<group>"; };
+		9187317E9CD04137B4D31EF5 /* Roboto_Condensed-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-BoldItalic.ttf"; path = "../assets/fonts/Roboto_Condensed-BoldItalic.ttf"; sourceTree = "<group>"; };
+		9A8A5FD24DD34E77974EDCDC /* Roboto-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Regular.ttf"; path = "../assets/fonts/Roboto-Regular.ttf"; sourceTree = "<group>"; };
+		9D5299EA9F5A46A296E106AD /* Roboto_SemiCondensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-ExtraLightItalic.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		A1746B8CA2DD40449B86354D /* Roboto_SemiCondensed-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-Light.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-Light.ttf"; sourceTree = "<group>"; };
+		A847F689DBB64DA38B019A81 /* Roboto_Condensed-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-BlackItalic.ttf"; path = "../assets/fonts/Roboto_Condensed-BlackItalic.ttf"; sourceTree = "<group>"; };
+		B602FE69A1864CCF92892E85 /* Roboto-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Italic.ttf"; path = "../assets/fonts/Roboto-Italic.ttf"; sourceTree = "<group>"; };
+		B8E9D6388EAC460685E25829 /* Roboto_SemiCondensed-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-Thin.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-Thin.ttf"; sourceTree = "<group>"; };
+		B8F077ADE03E47F8B045C8C5 /* Roboto_Condensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-ExtraBoldItalic.ttf"; path = "../assets/fonts/Roboto_Condensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		C3D1EC9AC2DA435EA9DE2E61 /* Roboto-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-ExtraLight.ttf"; path = "../assets/fonts/Roboto-ExtraLight.ttf"; sourceTree = "<group>"; };
+		C4184C15A46D473DBEEE9FDB /* Roboto_SemiCondensed-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-BoldItalic.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-BoldItalic.ttf"; sourceTree = "<group>"; };
+		C67AB07A9D7B4B8092433ABC /* Roboto_SemiCondensed-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-ExtraLight.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-ExtraLight.ttf"; sourceTree = "<group>"; };
+		CCD0000A166F415697757982 /* Roboto_SemiCondensed-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-LightItalic.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-LightItalic.ttf"; sourceTree = "<group>"; };
+		D1E9876D9896476E8A638840 /* Roboto-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Bold.ttf"; path = "../assets/fonts/Roboto-Bold.ttf"; sourceTree = "<group>"; };
+		D32BE40991034C1891F89D30 /* Roboto_SemiCondensed-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-Black.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-Black.ttf"; sourceTree = "<group>"; };
+		E3C6900765334272BB85798F /* Roboto_SemiCondensed-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-Regular.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-Regular.ttf"; sourceTree = "<group>"; };
+		E625426DAF934B11A19E2731 /* Roboto_Condensed-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-Black.ttf"; path = "../assets/fonts/Roboto_Condensed-Black.ttf"; sourceTree = "<group>"; };
+		E79BFCBC4FF641AB9DCE95C1 /* Roboto-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-SemiBoldItalic.ttf"; path = "../assets/fonts/Roboto-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		E91FBCB0F7A44D2BB4FA7164 /* Roboto-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-MediumItalic.ttf"; path = "../assets/fonts/Roboto-MediumItalic.ttf"; sourceTree = "<group>"; };
+		E9AA3B78FA3A4337BB7E8860 /* Roboto_Condensed-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-Bold.ttf"; path = "../assets/fonts/Roboto_Condensed-Bold.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		EF43F8103B8845A29EEC211A /* Roboto_SemiCondensed-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_SemiCondensed-ExtraBold.ttf"; path = "../assets/fonts/Roboto_SemiCondensed-ExtraBold.ttf"; sourceTree = "<group>"; };
+		F76606E6CDEF4EA4B4966B4F /* Roboto-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Black.ttf"; path = "../assets/fonts/Roboto-Black.ttf"; sourceTree = "<group>"; };
+		FC57B0FFD9744598891927F5 /* Roboto-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-BoldItalic.ttf"; path = "../assets/fonts/Roboto-BoldItalic.ttf"; sourceTree = "<group>"; };
+		FCEDCF7F757B4FD090453CEA /* Roboto_Condensed-ThinItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto_Condensed-ThinItalic.ttf"; path = "../assets/fonts/Roboto_Condensed-ThinItalic.ttf"; sourceTree = "<group>"; };
+		FD0F464C7B4A4E4AB979916B /* Roboto-ThinItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-ThinItalic.ttf"; path = "../assets/fonts/Roboto-ThinItalic.ttf"; sourceTree = "<group>"; };
+		FFDE0458FAFE455484856FEE /* Roboto-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-ExtraBoldItalic.ttf"; path = "../assets/fonts/Roboto-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +183,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				BD628A70E38444E4908E8706 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +205,68 @@
 				5709B34CF0A7D63546082F79 /* Pods-FacebookSymbian.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		BD628A70E38444E4908E8706 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0F24A11FB22B44D4B3DE6E04 /* Roboto-Medium.ttf */,
+				9D5299EA9F5A46A296E106AD /* Roboto_SemiCondensed-ExtraLightItalic.ttf */,
+				37FDF67CBC1F41C1811B6B69 /* Roboto_Condensed-ExtraLightItalic.ttf */,
+				C4184C15A46D473DBEEE9FDB /* Roboto_SemiCondensed-BoldItalic.ttf */,
+				B8F077ADE03E47F8B045C8C5 /* Roboto_Condensed-ExtraBoldItalic.ttf */,
+				1885132381FC4BEEB441EF95 /* Roboto-Light.ttf */,
+				1DA9F46670DE494694CEB1F4 /* Roboto_SemiCondensed-ThinItalic.ttf */,
+				C67AB07A9D7B4B8092433ABC /* Roboto_SemiCondensed-ExtraLight.ttf */,
+				E625426DAF934B11A19E2731 /* Roboto_Condensed-Black.ttf */,
+				5884E319C55C4FC9AB3B9262 /* Roboto_SemiCondensed-SemiBoldItalic.ttf */,
+				7B09480E85044781B501CB96 /* Roboto_SemiCondensed-SemiBold.ttf */,
+				EF43F8103B8845A29EEC211A /* Roboto_SemiCondensed-ExtraBold.ttf */,
+				4B643FB3F72A45FCB43CFA0B /* Roboto_SemiCondensed-BlackItalic.ttf */,
+				9A8A5FD24DD34E77974EDCDC /* Roboto-Regular.ttf */,
+				4930D309125D4E2D8132321D /* Roboto_Condensed-Italic.ttf */,
+				39F02194242242F6AFAF97E5 /* Roboto_Condensed-SemiBold.ttf */,
+				E91FBCB0F7A44D2BB4FA7164 /* Roboto-MediumItalic.ttf */,
+				2196D928488643EB898DE0E5 /* Roboto_SemiCondensed-Medium.ttf */,
+				2CD65078C4C943E4B7A44C75 /* Roboto_SemiCondensed-Bold.ttf */,
+				CCD0000A166F415697757982 /* Roboto_SemiCondensed-LightItalic.ttf */,
+				FFDE0458FAFE455484856FEE /* Roboto-ExtraBoldItalic.ttf */,
+				B8E9D6388EAC460685E25829 /* Roboto_SemiCondensed-Thin.ttf */,
+				E79BFCBC4FF641AB9DCE95C1 /* Roboto-SemiBoldItalic.ttf */,
+				D32BE40991034C1891F89D30 /* Roboto_SemiCondensed-Black.ttf */,
+				1034B97A31A34398A8FDE341 /* Roboto_SemiCondensed-ExtraBoldItalic.ttf */,
+				A1746B8CA2DD40449B86354D /* Roboto_SemiCondensed-Light.ttf */,
+				3A1CC54D7E164FB1A91B859C /* Roboto_SemiCondensed-MediumItalic.ttf */,
+				061C082DB6E144C99A1426A1 /* Roboto-ExtraLightItalic.ttf */,
+				29C3EAF7490B4128941AADFD /* Roboto_Condensed-ExtraBold.ttf */,
+				A847F689DBB64DA38B019A81 /* Roboto_Condensed-BlackItalic.ttf */,
+				43DDB3A847754C21B021551D /* Roboto_Condensed-Regular.ttf */,
+				E9AA3B78FA3A4337BB7E8860 /* Roboto_Condensed-Bold.ttf */,
+				1138F13CF1F54DBCAF814113 /* Roboto_Condensed-Medium.ttf */,
+				4B8651C7DDAB48CD98D2638F /* Roboto_SemiCondensed-Italic.ttf */,
+				9187317E9CD04137B4D31EF5 /* Roboto_Condensed-BoldItalic.ttf */,
+				C3D1EC9AC2DA435EA9DE2E61 /* Roboto-ExtraLight.ttf */,
+				FD0F464C7B4A4E4AB979916B /* Roboto-ThinItalic.ttf */,
+				3FDBA0C185DB41AE84097AFD /* Roboto_Condensed-SemiBoldItalic.ttf */,
+				90F36D347C4043769BEB4969 /* Roboto_Condensed-Thin.ttf */,
+				FC57B0FFD9744598891927F5 /* Roboto-BoldItalic.ttf */,
+				556E0FCA244242F68CE5CA82 /* Roboto_Condensed-ExtraLight.ttf */,
+				FCEDCF7F757B4FD090453CEA /* Roboto_Condensed-ThinItalic.ttf */,
+				6E1B3836196D464EB1579E48 /* Roboto_Condensed-MediumItalic.ttf */,
+				6316BCEE80894FB6B9707A27 /* Roboto-ExtraBold.ttf */,
+				1A8EEA2A31504D05AB63CCB0 /* Roboto-LightItalic.ttf */,
+				E3C6900765334272BB85798F /* Roboto_SemiCondensed-Regular.ttf */,
+				2458B5147F3747F6BFAB8EF5 /* Roboto-SemiBold.ttf */,
+				B602FE69A1864CCF92892E85 /* Roboto-Italic.ttf */,
+				31C53744F0C64BD991A12966 /* Roboto-BlackItalic.ttf */,
+				D1E9876D9896476E8A638840 /* Roboto-Bold.ttf */,
+				75866D50758D4E02A204A165 /* Roboto-Thin.ttf */,
+				F76606E6CDEF4EA4B4966B4F /* Roboto-Black.ttf */,
+				2EB7F4E61AA64D35A1CC763B /* Roboto_Condensed-LightItalic.ttf */,
+				5A8829FE8AEC408A87484899 /* Roboto_Condensed-Light.ttf */,
+			);
+			name = Resources;
+			path = "";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -161,6 +332,60 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				10C5C9B559ACBF18691BBF66 /* PrivacyInfo.xcprivacy in Resources */,
+				091D6ED6110E41F6A4B8E8C2 /* Roboto-Medium.ttf in Resources */,
+				4E3CE4BB7CA54D7681F337AC /* Roboto_SemiCondensed-ExtraLightItalic.ttf in Resources */,
+				389CE34FB6E3426386320C22 /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */,
+				9294AA02EB24487BA02C2195 /* Roboto_SemiCondensed-BoldItalic.ttf in Resources */,
+				42C8A0AF573E49F6A5EC50F2 /* Roboto_Condensed-ExtraBoldItalic.ttf in Resources */,
+				27D32858976D4895A8682C80 /* Roboto-Light.ttf in Resources */,
+				8ABC364541624A9EBE569309 /* Roboto_SemiCondensed-ThinItalic.ttf in Resources */,
+				16168D3DAA7C482B8C2AAE70 /* Roboto_SemiCondensed-ExtraLight.ttf in Resources */,
+				689C86FDA8C34BAFB520F8E6 /* Roboto_Condensed-Black.ttf in Resources */,
+				8A9E1B4714AE44F9AE299201 /* Roboto_SemiCondensed-SemiBoldItalic.ttf in Resources */,
+				9E95F6B6D84A452699A3CB80 /* Roboto_SemiCondensed-SemiBold.ttf in Resources */,
+				4018F00E390B465AAE4E7387 /* Roboto_SemiCondensed-ExtraBold.ttf in Resources */,
+				9A8F4CBBCFE847A9B8168A6D /* Roboto_SemiCondensed-BlackItalic.ttf in Resources */,
+				C03445EEC8AA41B0934CDC53 /* Roboto-Regular.ttf in Resources */,
+				D59514382CCF49508BD4F9C3 /* Roboto_Condensed-Italic.ttf in Resources */,
+				47051BDDEABD49DEA463C64C /* Roboto_Condensed-SemiBold.ttf in Resources */,
+				1BBDE2C03F5A4B6FA5A4BB2C /* Roboto-MediumItalic.ttf in Resources */,
+				645C4A38F7C340949C6CD14A /* Roboto_SemiCondensed-Medium.ttf in Resources */,
+				FF2D017C9B924AB481D982D8 /* Roboto_SemiCondensed-Bold.ttf in Resources */,
+				11B5FB86D71D4D15BAB32A16 /* Roboto_SemiCondensed-LightItalic.ttf in Resources */,
+				EB02D433BDEA45609B64755C /* Roboto-ExtraBoldItalic.ttf in Resources */,
+				76660C73117045CABD9BF2A4 /* Roboto_SemiCondensed-Thin.ttf in Resources */,
+				7447BD816452437581E28C6B /* Roboto-SemiBoldItalic.ttf in Resources */,
+				222AEED61AF740498922A865 /* Roboto_SemiCondensed-Black.ttf in Resources */,
+				3F6ABCFA07CA4CE5A58763C7 /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
+				8046FA63EACE40B3991923CC /* Roboto_SemiCondensed-Light.ttf in Resources */,
+				065CFD2971004596B26ACA94 /* Roboto_SemiCondensed-MediumItalic.ttf in Resources */,
+				F4ABB131B4BC48E6A9F694AF /* Roboto-ExtraLightItalic.ttf in Resources */,
+				721BB89B3B64420AAB8FCA6F /* Roboto_Condensed-ExtraBold.ttf in Resources */,
+				49035BF9EBFE4FA1812ABB54 /* Roboto_Condensed-BlackItalic.ttf in Resources */,
+				3C2C404B71134AE7B8CFC304 /* Roboto_Condensed-Regular.ttf in Resources */,
+				3B293544DC9546408A4E5A9B /* Roboto_Condensed-Bold.ttf in Resources */,
+				41DA34DF39F7457289132759 /* Roboto_Condensed-Medium.ttf in Resources */,
+				0EF52E890DD24D1FA67506BB /* Roboto_SemiCondensed-Italic.ttf in Resources */,
+				8E5BD8C0F45B49808D6321B2 /* Roboto_Condensed-BoldItalic.ttf in Resources */,
+				9D40F5017CCC4349B8851685 /* Roboto-ExtraLight.ttf in Resources */,
+				4B424A7528E641C29A713D4C /* Roboto-ThinItalic.ttf in Resources */,
+				913523EB0B9948B2A2C2A823 /* Roboto_Condensed-SemiBoldItalic.ttf in Resources */,
+				A987E59C8BC6487689C2A00F /* Roboto_Condensed-Thin.ttf in Resources */,
+				F6AD478A047F48AFAD731E19 /* Roboto-BoldItalic.ttf in Resources */,
+				7F1403DF849F4947822E7EFB /* Roboto_Condensed-ExtraLight.ttf in Resources */,
+				50CB5F207532496EB7719432 /* Roboto_Condensed-ThinItalic.ttf in Resources */,
+				E931636545164AAA86EEF420 /* Roboto_Condensed-MediumItalic.ttf in Resources */,
+				D55A5FEE71344096AFB13799 /* Roboto-ExtraBold.ttf in Resources */,
+				E08025E318FE480CA2699D2A /* Roboto-LightItalic.ttf in Resources */,
+				A22FC9489E134266AC288B18 /* Roboto_SemiCondensed-Regular.ttf in Resources */,
+				ABA5746D4B7D4E34B71559FD /* Roboto-SemiBold.ttf in Resources */,
+				E9540200922B440D8E875D26 /* Roboto-Italic.ttf in Resources */,
+				48CAF4A25D574EB481B20CCD /* Roboto-BlackItalic.ttf in Resources */,
+				A7F09D13F33D4CEF92A1548A /* Roboto-Bold.ttf in Resources */,
+				D21F6F51F4494733B97C380C /* Roboto-Thin.ttf in Resources */,
+				D9FF2E370A224DF0B43CC242 /* Roboto-Black.ttf in Resources */,
+				57F7C432F1F743BB9D0100A2 /* Roboto_Condensed-LightItalic.ttf in Resources */,
+				B89C54F676334D37AE6B387F /* Roboto_Condensed-Light.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -191,13 +416,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-FacebookSymbian/Pods-FacebookSymbian-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-FacebookSymbian/Pods-FacebookSymbian-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -234,13 +455,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-FacebookSymbian/Pods-FacebookSymbian-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-FacebookSymbian/Pods-FacebookSymbian-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;

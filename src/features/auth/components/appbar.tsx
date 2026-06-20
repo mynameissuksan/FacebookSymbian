@@ -12,7 +12,7 @@ export const AppBar = () => {
         alignItems: 'center',
       }}
     >
-      <Text style={{ color: '#fff', fontSize: 24, fontWeight: 'bold' }}>
+      <Text style={{ color: '#fff', fontSize: 24, fontWeight: 'bold',fontFamily: 'Roboto-Regular' }}>
         Enter
       </Text>
     </View>

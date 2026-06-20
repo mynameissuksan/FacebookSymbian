@@ -15,10 +15,16 @@ const Details = () => {
         }}
       >
         <Image
-          source={require('../../../assets/icons/like.png')}
+          source={require('../../../../assets/icons/like.png')}
           style={{ width: 25, height: 25 }}
         />
-        <Text style={{ color: '#949494', fontSize: 18 }}>
+        <Text
+          style={{
+            color: '#949494',
+            fontSize: 18,
+            fontFamily: 'Roboto-Regular',
+          }}
+        >
           Like this application
         </Text>
       </View>
@@ -31,13 +37,27 @@ const Details = () => {
         }}
       >
         <TouchableOpacity>
-          <Text style={{ color: '#72aed4', fontSize: 18, fontWeight: 400 }}>
+          <Text
+            style={{
+              color: '#72aed4',
+              fontSize: 18,
+              fontWeight: 400,
+              fontFamily: 'Roboto-Regular',
+            }}
+          >
             Get a Facebook account
           </Text>
         </TouchableOpacity>
 
         <TouchableOpacity>
-          <Text style={{ color: '#72aed4', fontSize: 18, fontWeight: 400 }}>
+          <Text
+            style={{
+              color: '#72aed4',
+              fontSize: 18,
+              fontWeight: 400,
+              fontFamily: 'Roboto-Regular',
+            }}
+          >
             Forgot your password?
           </Text>
         </TouchableOpacity>
@@ -45,10 +65,17 @@ const Details = () => {
         <TouchableOpacity>
           <View style={{ display: 'flex', flexDirection: 'row', gap: 5 }}>
             <Image
-              source={require('../../../assets/icons/flat.png')}
+              source={require('../../../../assets/icons/flat.png')}
               style={{ width: 25, height: 25 }}
             />
-            <Text style={{ color: '#72aed4', fontSize: 18, fontWeight: 400 }}>
+            <Text
+              style={{
+                color: '#72aed4',
+                fontSize: 18,
+                fontWeight: 400,
+                fontFamily: 'Roboto-Regular',
+              }}
+            >
               Languages
             </Text>
           </View>

@@ -18,6 +18,7 @@ const styles = StyleSheet.create({
     height: 40,
     justifyContent: 'center',
     alignItems: 'center',
+    fontFamily: 'Roboto-Regular',
     width: 200,
     borderRadius: 3,
   },

@@ -34,6 +34,7 @@ const Login = () => {
               fontWeight: 400,
               color: '#fff',
               letterSpacing: 2,
+              fontFamily: 'Roboto-Regular',
             }}
           >
             Help
@@ -44,6 +45,7 @@ const Login = () => {
               fontWeight: 400,
               color: '#fff',
               letterSpacing: 2,
+              fontFamily: 'Roboto-Regular',
             }}
           >
             Exit
